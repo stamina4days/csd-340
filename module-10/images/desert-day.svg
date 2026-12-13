@@ -1,0 +1,19 @@
+<!-- Prince Hubbard | December 8, 2026 | Assignment 10.3: JavaScript - Part 2 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f0a574"/><stop offset="1" stop-color="#ffe1a6"/></linearGradient><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#e5a36c"/><stop offset="1" stop-color="#a95b43"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#sky)"/>
+<circle cx="506" cy="74" r="36" fill="#fff1c0"/><g fill="#fff8e7" opacity=".65"><path d="M45 86q20-24 47-8 18-32 46-8 18-8 36 16z"/><path d="M262 47q18-19 39-7 20-20 43 7z"/></g>
+<path d="M0 222 70 176 106 186 135 136 208 136 239 189 305 214 363 163 402 166 429 126 501 126 531 176 640 221V290H0Z" fill="#ce8b68"/>
+<path d="M0 255 84 207 133 210 161 177 221 177 252 221 333 255 411 208 456 216 510 185 572 188 640 230V290H0Z" fill="#b66b51"/>
+<path d="M0 267 Q164 226 320 270 T640 252V400H0Z" fill="url(#ground)"/>
+<path d="M0 319 Q150 256 345 321 T640 305V400H0Z" fill="#edb078"/>
+<path d="M0 374 Q150 313 315 369 T640 342V400H0Z" fill="#944d3c"/>
+<g transform="translate(95 356) scale(1.15)" fill="none" stroke="#41624f" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0V-104" stroke-width="17"/><path d="M0 -39h-24q-9 0-9-10v-24 M0 -59h22q10 0 10-10v-19" stroke-width="11"/></g>
+<g transform="translate(555 345) scale(0.9)" fill="none" stroke="#41624f" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0V-104" stroke-width="17"/><path d="M0 -39h-24q-9 0-9-10v-24 M0 -59h22q10 0 10-10v-19" stroke-width="11"/></g>
+<g transform="translate(470 299) scale(0.45)" fill="none" stroke="#41624f" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0V-104" stroke-width="17"/><path d="M0 -39h-24q-9 0-9-10v-24 M0 -59h22q10 0 10-10v-19" stroke-width="11"/></g>
+<path d="M164 353l6-6 12-2 10 8Z" fill="#b66b51"/>
+<path d="M271 330l6-6 12-2 10 8Z" fill="#b66b51"/>
+<path d="M396 373l6-6 12-2 10 8Z" fill="#b66b51"/>
+<path d="M48 382l6-6 12-2 10 8Z" fill="#b66b51"/>
+<path d="M593 363l6-6 12-2 10 8Z" fill="#b66b51"/>
+</svg>
