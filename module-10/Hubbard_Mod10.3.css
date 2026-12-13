@@ -1,0 +1,25 @@
+/*
+    Prince Hubbard
+    December 8, 2026
+    Assignment 10.3: JavaScript - Part 2
+*/
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #f2f5f7;
+    color: #202f3b;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+main { max-width: 1000px; margin: 0 auto; padding: 35px 20px; text-align: center; }
+h1 { font-size: 28px; margin: 0 0 12px; }
+h2 { color: #326078; margin-bottom: 6px; }
+.instructions { margin: 0 auto 26px; max-width: 650px; }
+.gallery { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
+section { flex: 1 1 320px; max-width: 470px; min-width: 0; background: white; padding: 18px; border: 1px solid #d5dfe4; border-radius: 10px; }
+h3 { margin: 0 0 12px; }
+.gallery img { display: block; width: 100%; height: auto; border-radius: 6px; cursor: pointer; border: 2px solid transparent; }
+.gallery img:hover, .gallery img:focus-visible { border-color: #326078; outline: 2px solid #326078; outline-offset: 2px; }
+.caption { margin: 12px 0 0; color: #344c59; min-height: 1.5em; }
+.footer { margin-top: 28px; }
+a { color: #245a76; }

@@ -1,0 +1,56 @@
+<!--
+    Prince Hubbard
+    December 8, 2026
+    Assignment 10.3: JavaScript - Part 2
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+    <link rel="stylesheet" href="Hubbard_Mod10.3.css">
+    <script>
+        // Change the clicked image and its caption between two versions.
+        function changeImage(image, firstFile, secondFile, firstCaption, secondCaption, captionId) {
+            var caption = document.getElementById(captionId);
+
+            if (image.getAttribute("src") === firstFile) {
+                image.src = secondFile;
+                image.alt = secondCaption;
+                caption.textContent = secondCaption;
+                image.setAttribute("aria-pressed", "true");
+            } else {
+                image.src = firstFile;
+                image.alt = firstCaption;
+                caption.textContent = firstCaption;
+                image.setAttribute("aria-pressed", "false");
+            }
+        }
+    </script>
+</head>
+<body>
+    <main>
+        <h1>Assignment 10.3: JavaScript - Part 2</h1>
+        <h2>Worlds After Dark</h2>
+        <p class="instructions">Click either illustration to switch between daylight and nighttime. Click again to switch back.</p>
+        <div class="gallery">
+            <section>
+                <h3>Mountain Lake</h3>
+                <img src="images/lake-day.svg" alt="A mountain lake in daylight" role="button" tabindex="0" aria-pressed="false"
+                     onclick="changeImage(this, 'images/lake-day.svg', 'images/lake-night.svg', 'A mountain lake in daylight', 'A mountain lake under the stars', 'lake-caption')"
+                     onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+                <p id="lake-caption" class="caption" aria-live="polite">A mountain lake in daylight</p>
+            </section>
+            <section>
+                <h3>Desert Horizon</h3>
+                <img src="images/desert-day.svg" alt="A desert beneath the afternoon sun" role="button" tabindex="0" aria-pressed="false"
+                     onclick="changeImage(this, 'images/desert-day.svg', 'images/desert-night.svg', 'A desert beneath the afternoon sun', 'A desert beneath the moonlight', 'desert-caption')"
+                     onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+                <p id="desert-caption" class="caption" aria-live="polite">A desert beneath the afternoon sun</p>
+            </section>
+        </div>
+        <p class="footer"><a href="../index.html">Return to the landing page</a></p>
+    </main>
+</body>
+</html>
