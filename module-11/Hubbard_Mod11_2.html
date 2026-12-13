@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+Name: Prince Hubbard
+Date: December 13, 2026
+Assignment 11.2: JavaScript - Part 3
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSD 340 Web Development with HTML and CSS</title>
+    <link rel="stylesheet" href="Hubbard_Mod11_2.css">
+</head>
+<body>
+    <main>
+        <header>
+            <p class="course">CSD 340 | Module 11</p>
+            <h1>Assignment 11.2: JavaScript - Part 3</h1>
+        </header>
+        <section class="panel" aria-labelledby="list-heading">
+            <h2 id="list-heading">My To-Do List</h2>
+            <p>Enter a task and click Add. Use Delete Last Entry to remove the last item in the current list, or Sort to arrange tasks alphabetically.</p>
+            <label for="taskInput">New task</label>
+            <input type="text" id="taskInput" placeholder="Enter something to do" autocomplete="off">
+            <div class="actions">
+                <button type="button" onclick="addEntry()">Add</button>
+                <button type="button" class="secondary" onclick="deleteLastEntry()">Delete Last Entry</button>
+                <button type="button" class="secondary" onclick="sortEntries()">Sort</button>
+            </div>
+            <div class="list-header">
+                <h3>Things to do</h3>
+                <span id="taskCount" aria-live="polite">0 tasks</span>
+            </div>
+            <p id="emptyMessage">Your list is empty. Add a task to get started.</p>
+            <ol id="taskList" aria-live="polite"></ol>
+        </section>
+        <footer><a href="../index.html">Return to Landing Page</a></footer>
+    </main>
+    <script>
+        const tasks = [];
+
+        function addEntry() {
+            const input = document.getElementById('taskInput');
+            const task = input.value.trim();
+            if (task === '') {
+                alert('Please enter a task before clicking Add.');
+                input.focus();
+                return;
+            }
+            tasks.push(task);
+            alert('Added: ' + task);
+            input.value = '';
+            displayEntries();
+            input.focus();
+        }
+
+        function deleteLastEntry() {
+            if (tasks.length === 0) {
+                alert('There are no entries to delete.');
+                return;
+            }
+            const removed = tasks.pop();
+            alert('Deleted: ' + removed);
+            displayEntries();
+        }
+
+        function sortEntries() {
+            tasks.sort(function(a, b) {
+                return a.localeCompare(b, 'en', { sensitivity: 'base' });
+            });
+            alert('The to-do list has been sorted alphabetically.');
+            displayEntries();
+        }
+
+        function displayEntries() {
+            const list = document.getElementById('taskList');
+            list.textContent = '';
+            for (let i = 0; i < tasks.length; i++) {
+                const item = document.createElement('li');
+                item.textContent = tasks[i];
+                list.appendChild(item);
+            }
+            document.getElementById('taskCount').textContent =
+                tasks.length + (tasks.length === 1 ? ' task' : ' tasks');
+            document.getElementById('emptyMessage').hidden = tasks.length !== 0;
+        }
+
+        displayEntries();
+    </script>
+</body>
+</html>
